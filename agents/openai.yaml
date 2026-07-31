@@ -1,0 +1,4 @@
+interface:
+  display_name: "对标设定"
+  short_description: "拆解对标短剧，沿三条路线生成、校验并持续迭代新设定"
+  default_prompt: "使用 $benchmark-setting-generator 分析这部对标短剧，按用户指定的市场、方法和数量生成候选；未指定时遵循Skill默认矩阵并按方法逐轮评审。"
